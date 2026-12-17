@@ -8,7 +8,7 @@ import streamlit as st
 # KONFIGURASI HALAMAN
 # ==============================================================================
 st.set_page_config(
-    page_title="SPK Supplier Cafe — SAW Research Lab",
+    page_title="SPK Supplier Cafe",
     page_icon="☕",
     layout="wide",
     initial_sidebar_state="expanded",
